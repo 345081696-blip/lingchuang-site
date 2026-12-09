@@ -1,28 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lingchuang.ai/index.html</loc>
+    <loc>https://345081696-blip.github.io/lingchuang-site/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://lingchuang.ai/services.html</loc>
+    <loc>https://345081696-blip.github.io/lingchuang-site/services.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lingchuang.ai/about.html</loc>
+    <loc>https://345081696-blip.github.io/lingchuang-site/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lingchuang.ai/tech.html</loc>
+    <loc>https://345081696-blip.github.io/lingchuang-site/tech.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lingchuang.ai/contact.html</loc>
+    <loc>https://345081696-blip.github.io/lingchuang-site/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://345081696-blip.github.io/lingchuang-site/downloads.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
